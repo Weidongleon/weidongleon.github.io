@@ -187,11 +187,12 @@
   .legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 10px; vertical-align: middle; }
 
   /* Recognition & path */
-  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; }
-  .rows { list-style: none; padding: 0; margin: 0; }
-  .rows li { display: grid; grid-template-columns: 64px 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); font-size: 15px; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+  .col-h { display: block; margin-bottom: 14px; }
+  .rows { list-style: none; padding: 0; margin: 0; border-bottom: 1px solid var(--line); }
+  .rows li { display: grid; grid-template-columns: 52px 1fr; gap: 14px; min-height: 78px; padding: 15px 0; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.5; }
   .rows li .y { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; padding-top: 2px; }
-  .rows li small { display: block; color: var(--muted); font-size: 13px; }
+  .rows li small { display: block; color: var(--muted); font-size: 13px; margin-top: 3px; }
 
   /* Contact */
   .contact { text-align: center; padding: 160px 0 140px; }
@@ -633,20 +634,26 @@
   <div class="wrap">
     <div class="sec-head reveal"><h2>Path</h2><span class="label">Recognition & training</span></div>
     <div class="two-col">
-      <ul class="rows reveal">
+      <div class="reveal">
+      <span class="label col-h">Recognition</span>
+      <ul class="rows">
         <li><span class="y">2026</span><span>OYSS-MiniMax AI+ Hackathon<small>First place</small></span></li>
         <li><span class="y">2026</span><span>Cambridge RealityX Hackathon<small>Track winner</small></span></li>
         <li><span class="y">2026</span><span>King’s College London 3MT<small>Grand final</small></span></li>
         <li><span class="y">2025</span><span>Global Innovation Show G-star<small>Top 30</small></span></li>
         <li><span class="y">2018</span><span>GM PACE<small>Global first place</small></span></li>
       </ul>
-      <ul class="rows reveal">
-        <li><span class="y">2026</span><span>Postdoc, Trustworthy Dental AI<small>Centre for Oral, Clinical & Translational Sciences, Guy’s Hospital, King’s College London</small></span></li>
-        <li><span class="y">2021</span><span>PhD, Biomedical Engineering<small>School of Biomedical Engineering & Imaging Sciences, St Thomas’ Hospital, King’s College London</small></span></li>
-        <li><span class="y">2020</span><span><a class="link" href="https://www.imperial.ac.uk/study/courses/postgraduate-taught/medical-device-design/" target="_blank" rel="noopener">MRes, Medical Device Design & Entrepreneurship</a><small>Imperial College London · Merit</small></span></li>
+      </div>
+      <div class="reveal">
+      <span class="label col-h">Education &amp; positions</span>
+      <ul class="rows">
+        <li><span class="y">2026</span><span>Postdoc, Trustworthy Dental AI<small>Guy’s Hospital, King’s College London</small></span></li>
+        <li><span class="y">2021</span><span>PhD, Biomedical Engineering<small>St Thomas’ Hospital, King’s College London</small></span></li>
+        <li><span class="y">2020</span><span>MRes, Medical Device Design &amp; Entrepreneurship<small><a class="link" href="https://www.imperial.ac.uk/study/courses/postgraduate-taught/medical-device-design/" target="_blank" rel="noopener">Imperial College London</a> · Merit</small></span></li>
         <li><span class="y">2018</span><span>BEng, Mechanical Engineering<small>University of Birmingham · First Class</small></span></li>
         <li><span class="y">2016</span><span>BEng, Vehicle Engineering<small>Wuhan University of Technology</small></span></li>
       </ul>
+      </div>
     </div>
   </div>
 </section>
