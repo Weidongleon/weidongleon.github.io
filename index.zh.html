@@ -139,6 +139,8 @@
   .proj { list-style: none; padding: 0; margin: 14px 0 0; }
   .proj li { display: grid; grid-template-columns: 44px 1fr; gap: 10px; padding: 7px 0; font-size: 14.5px; color: var(--muted); border-top: 1px dashed var(--line); }
   .proj li .y { font-variant-numeric: tabular-nums; color: var(--faint); font-size: 13px; padding-top: 1px; }
+  .proj.duties li { grid-template-columns: 64px 1fr; }
+  .proj.duties li .y { color: var(--sage); font-size: 13px; letter-spacing: .08em; padding-top: 1px; }
 
 
   /* Products */
@@ -347,7 +349,7 @@
       <ul class="roles">
         <li><b>可信赖牙科 AI 博士后</b>，Centre for Oral, Clinical & Translational Sciences，Guy’s Hospital，伦敦国王学院</li>
         <li><b>创始人</b>，DeepTech Founders’ Club · OYSS UK</li>
-        <li><b>生物医学工程与影像科学博士</b>，St Thomas’ Hospital，伦敦国王学院</li>
+        <li><b>生物医学工程与影像科学博士</b>，St Thomas’ Hospital，伦敦国王学院 · <a class="link" href="https://kclpure.kcl.ac.uk/portal/en/studentTheses/ultrasonic-needle-tracking-based-on-fibre-optic-transducers/" target="_blank" rel="noopener">博士论文</a></li>
         <li><b>医疗器械设计与创业研究型硕士（MRes）</b>，<a class="link" href="https://www.imperial.ac.uk/study/courses/postgraduate-taught/medical-device-design/" target="_blank" rel="noopener">帝国理工学院</a></li>
         <li><b>机械工程工学学士</b>，伯明翰大学</li>
       </ul>
@@ -371,7 +373,7 @@
     <div class="about-grid">
     <div class="about reveal">
       <p class="big">我是梁维栋（James），一名生物医学工程师，现为伦敦国王学院牙科学院（Faculty of Dentistry, Oral &amp; Craniofacial Sciences）的博士后研究员，从事牙科 AI 研究。</p>
-      <p>我目前的工作聚焦于开发可信赖的 AI 工具，帮助牙医审阅临床记录、发现记录中的缺漏并提升记录质量。我与临床医生和 AI 研究者密切合作，把临床指南、专家反馈和以用户为中心的设计结合起来，打造契合日常牙科诊疗的工具。</p>
+      <p>我目前的工作聚焦于开发可信赖的 AI 工具，帮助牙医审阅临床记录、发现记录中的缺漏并提升记录质量。我与临床医生和 AI 研究者密切合作，把临床指南、专家反馈和以用户为中心的设计结合起来，打造契合日常牙科诊疗的工具。我组织牙医工作坊收集专家意见，负责数据采集，并主导项目的研究伦理与合规工作。</p>
       <p>我的研究兴趣涵盖医疗 AI、生物医学影像、影像引导介入以及医疗器械研发。我尤其关注如何把工程研究转化为解决临床问题的实用方案，将技术开发与临床评估、创业连接起来。</p>
       <p>我在伦敦国王学院的<a class="link" href="https://www.kcl.ac.uk/bmeis" target="_blank" rel="noopener">生物医学工程</a>博士研究，聚焦于用于影像引导手术的三维容积超声成像与光纤针尖追踪，导师为 <a class="link" href="https://www.kcl.ac.uk/people/wenfeng-xia" target="_blank" rel="noopener">Dr Wenfeng Xia</a> 与 <a class="link" href="https://www.kcl.ac.uk/people/sebastien-ourselin" target="_blank" rel="noopener">Professor Sebastien Ourselin FREng</a>。</p>
       <p>我拥有帝国理工学院的<a class="link" href="https://www.imperial.ac.uk/study/courses/postgraduate-taught/medical-device-design/" target="_blank" rel="noopener">医疗器械设计与创业</a>研究型硕士（MRes）学位，导师为 <a class="link" href="https://profiles.imperial.ac.uk/d.farina" target="_blank" rel="noopener">Professor Dario Farina</a> 与 <a class="link" href="https://profiles.imperial.ac.uk/james.moore.jr" target="_blank" rel="noopener">Professor James Moore Jr</a>；并以一等荣誉获得伯明翰大学机械工程工学学士学位，导师为 Professor Duc Truong Pham OBE, FREng。</p>
@@ -406,6 +408,11 @@
         <div>
           <h3>伦敦国王学院牙科学院 · 牙科 AI 研究</h3>
           <p>在伦敦国王学院的 <a class="link" href="https://www.kcl.ac.uk/dentistry/research/centre-for-oral-clinical-translational-sciences" target="_blank" rel="noopener">Centre for Oral, Clinical &amp; Translational Sciences</a>（COCTS），我开发可信赖的 AI，帮助牙医审阅临床记录、发现记录缺漏并提升记录质量——以“软件即医疗器械”（SaMD）的形式交付，并与临床医生和 AI 研究者协作。</p>
+          <ul class="proj duties">
+            <li><span class="y">工作坊</span><span>组织并主持牙医工作坊，收集人类专家意见，让 AI 对记录质量的判断建立在临床经验之上。</span></li>
+            <li><span class="y">数据</span><span>负责数据采集，用于 AI 的开发与评估。</span></li>
+            <li><span class="y">伦理</span><span>主导项目的研究伦理与合规工作，包括通过伦敦国王学院 Research Ethics Management Application 提交的伦理申请。</span></li>
+          </ul>
         </div>
         <div class="meta"><b>博士后研究员</b>2026年7月 – 至今</div>
       </li>
@@ -465,7 +472,7 @@
           <div class="label">可信赖牙科 AI · Guy’s Hospital，伦敦国王学院 · 开发中</div>
           <h3 style="margin-top:10px">临床记录自审 AI</h3>
         </div>
-        <p>帮助牙科临床医生自查记录中缺漏与风险的 AI，与临床医生及产业伙伴共同开发，以“软件即医疗器械”（SaMD）形式交付。更多内容即将分享。</p>
+        <p>帮助牙科临床医生自查记录中缺漏与风险的 AI，与临床医生及产业伙伴共同开发，以“软件即医疗器械”（SaMD）形式交付。其设计参考了在牙医工作坊中收集的专家意见。更多内容即将分享。</p>
       </div>
     </article>
 
