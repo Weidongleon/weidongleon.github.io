@@ -25,16 +25,6 @@
   viewer.addEventListener('click',e=>{
     if(e.target===viewer)viewer.close();
   });
-  function drawLogo(el,n,center,space){
-    for(let i=0;i<n;i++){
-      const a=2.39996323*i,r=space*Math.sqrt(i+.32);
-      const dot=document.createElementNS('http://www.w3.org/2000/svg','circle');
-      dot.setAttribute('cx',center+r*Math.cos(a));dot.setAttribute('cy',center+r*Math.sin(a));
-      dot.setAttribute('r',1.1+.46*i/n);
-      dot.setAttribute('fill','currentColor');el.appendChild(dot);
-    }
-  }
-  drawLogo(document.querySelector('.orb'),72,20,2.21);
 
   function setup(root){
     const home=root.parentElement,model=root.dataset.model;
