@@ -1,0 +1,14 @@
+dialog { border: none; padding: 0; background: transparent; max-width: calc(100vw - 32px); }
+  dialog::backdrop { background: rgba(20,24,22,.45); backdrop-filter: blur(4px); }
+  .gate { width: 380px; max-width: 100%; background: var(--paper); color: var(--ink); border-radius: 18px; padding: 40px 36px 32px; text-align: center; }
+  .gate h3 { font-size: 28px; margin: 12px 0 10px; }
+  .gate p { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+  .hold { position: relative; width: 132px; height: 132px; margin: 0 auto 20px; border-radius: 50%; border: none; background: none; cursor: pointer; color: var(--ink); font: 400 13px var(--sans); touch-action: none; -webkit-user-select: none; user-select: none; }
+  .hold svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+  .hold .track { fill: none; stroke: var(--line); stroke-width: 2; }
+  .hold .prog { fill: none; stroke: var(--sage); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 377; stroke-dashoffset: 377; }
+  .hold:focus-visible { outline: 2px solid var(--sage); outline-offset: 4px; }
+  .gate .status { min-height: 20px; font-size: 13px; color: var(--sage); margin-bottom: 18px; }
+  .gate .alt { font-size: 13px; color: var(--muted); }
+  .gate .close { margin-top: 18px; background: none; border: none; color: var(--muted); font: inherit; font-size: 13px; cursor: pointer; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
